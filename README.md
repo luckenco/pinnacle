@@ -37,7 +37,9 @@ This loads Pinnacle for this run. Your existing Pi configuration still applies.
 
 ## Prompts
 
+- [`/handoff [focus]`](prompts/handoff.md): Drafts a self-contained, low-ceremony handoff prompt for another trusted agent with inlined issue and repo context.
 - [`/implement <task>`](prompts/implement.md): Implements a bounded task with behavior verification, focused review, and an evidence-based handoff.
+- [`/verify-pr <pr-or-revision>`](prompts/verify-pr.md): Verifies a pull request or revision in an isolated local environment against real database and runtime boundaries without internal mocks.
 
 ## Subagent models
 
